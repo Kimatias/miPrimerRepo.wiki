@@ -3,4 +3,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto]
+[Explicación del proyecto](/proyecto.md)
