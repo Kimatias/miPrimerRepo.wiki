@@ -1,0 +1,1 @@
+Aquí te explicamos la arquitectura del proyecto
